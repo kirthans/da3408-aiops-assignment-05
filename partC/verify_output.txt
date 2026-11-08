@@ -1,0 +1,33 @@
+ray cluster CPUs: 2.0
+CPU per model replica = 0.25, router = 0.1
+worst case CPU use (router + 2 prod + 3 candidate) = 1.35 <= 2
+candidate autoscaling_config = {'min_replicas': 1, 'max_replicas': 3, 'target_ongoing_requests': 2, 'upscale_delay_s': 5, 'downscale_delay_s': 30}
+  EtaV1    status=HEALTHY replicas={'RUNNING': 2}
+  EtaV2    status=HEALTHY replicas={'RUNNING': 1}
+  Router   status=HEALTHY replicas={'RUNNING': 1}
+
+(a) share of 1000 customers routed to candidate, weight=0.2
+  v2 share = 0.203 (203/1000)
+  PASS
+
+(b) 200 customers called again get the same arm
+  same arm: 200/200
+  PASS
+
+(c) delete the app, redeploy the identical app, call the 200 again
+  EtaV1    status=HEALTHY replicas={'RUNNING': 2}
+  EtaV2    status=HEALTHY replicas={'RUNNING': 1}
+  Router   status=HEALTHY replicas={'RUNNING': 1}
+  same arm after redeploy: 200/200
+  PASS
+
+(d) raise weight 0.2 -> 0.5
+  v2 share now = 0.513; v1->v2 moves = 310; v2->v1 moves = 0 (out of 203 previously on v2)
+  PASS
+
+(e) X-Beta: 1 forces candidate for 50 requests from customers normally on v1
+  with header -> v2: 50/50 ; same customers without header -> v1: 50/50
+  PASS
+
+all 5 checks passed
+[33m(raylet)[0m Task ServeController.graceful_shutdown failed. There are infinite retries remaining, so the task will be retried. Error: The actor is dead because it was killed by `ray.kill`.

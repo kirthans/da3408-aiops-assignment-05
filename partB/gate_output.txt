@@ -1,0 +1,72 @@
+== default thresholds ==
+{
+  "criteria": {
+    "mae_gain": {
+      "value": 0.4894,
+      "ok": true
+    },
+    "p95_ms": {
+      "value": 1.266,
+      "ok": true
+    },
+    "rush_slice": {
+      "value": -0.564,
+      "ok": true
+    },
+    "rain_slice": {
+      "value": -0.4592,
+      "ok": true
+    }
+  },
+  "promote": true,
+  "metrics": {
+    "prod": {
+      "mae": 11.955,
+      "mae_rush": 19.68,
+      "mae_rain": 11.623,
+      "p95_ms": 1.282
+    },
+    "candidate": {
+      "mae": 6.105,
+      "mae_rush": 8.58,
+      "mae_rain": 6.285,
+      "p95_ms": 1.266
+    }
+  }
+}
+== min_rel_gain=0.60 ==
+{
+  "criteria": {
+    "mae_gain": {
+      "value": 0.4894,
+      "ok": false
+    },
+    "p95_ms": {
+      "value": 1.272,
+      "ok": true
+    },
+    "rush_slice": {
+      "value": -0.564,
+      "ok": true
+    },
+    "rain_slice": {
+      "value": -0.4592,
+      "ok": true
+    }
+  },
+  "promote": false,
+  "metrics": {
+    "prod": {
+      "mae": 11.955,
+      "mae_rush": 19.68,
+      "mae_rain": 11.623,
+      "p95_ms": 1.292
+    },
+    "candidate": {
+      "mae": 6.105,
+      "mae_rush": 8.58,
+      "mae_rain": 6.285,
+      "p95_ms": 1.272
+    }
+  }
+}

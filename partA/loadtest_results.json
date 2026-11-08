@@ -1,0 +1,167 @@
+{
+  "baseline": [
+    {
+      "concurrency": 1,
+      "requests": 1233,
+      "rps": 308.2,
+      "p50_ms": 3.0,
+      "p95_ms": 4.6,
+      "p99_ms": 5.6,
+      "errors": 0,
+      "replicas": 1,
+      "versions": {
+        "v1": 1233
+      }
+    },
+    {
+      "concurrency": 2,
+      "requests": 1921,
+      "rps": 480.2,
+      "p50_ms": 3.8,
+      "p95_ms": 6.7,
+      "p99_ms": 8.9,
+      "errors": 0,
+      "replicas": 1,
+      "versions": {
+        "v1": 1921
+      }
+    },
+    {
+      "concurrency": 4,
+      "requests": 1673,
+      "rps": 418.2,
+      "p50_ms": 7.8,
+      "p95_ms": 17.4,
+      "p99_ms": 21.0,
+      "errors": 0,
+      "replicas": 1,
+      "versions": {
+        "v1": 1673
+      }
+    },
+    {
+      "concurrency": 8,
+      "requests": 1030,
+      "rps": 257.5,
+      "p50_ms": 32.1,
+      "p95_ms": 44.5,
+      "p99_ms": 52.7,
+      "errors": 0,
+      "replicas": 1,
+      "versions": {
+        "v1": 1030
+      }
+    },
+    {
+      "concurrency": 16,
+      "requests": 954,
+      "rps": 238.5,
+      "p50_ms": 66.6,
+      "p95_ms": 88.6,
+      "p99_ms": 105.5,
+      "errors": 0,
+      "replicas": 1,
+      "versions": {
+        "v1": 954
+      }
+    }
+  ],
+  "batch1": [
+    {
+      "concurrency": 1,
+      "requests": 1183,
+      "rps": 295.8,
+      "p50_ms": 2.9,
+      "p95_ms": 5.1,
+      "p99_ms": 5.8,
+      "errors": 0,
+      "replicas": 1,
+      "versions": {
+        "v1": 1183
+      }
+    }
+  ],
+  "batch100": [
+    {
+      "concurrency": 1,
+      "requests": 948,
+      "rps": 237.0,
+      "p50_ms": 3.6,
+      "p95_ms": 6.4,
+      "p99_ms": 6.6,
+      "errors": 0,
+      "replicas": 1,
+      "versions": {
+        "v1": 948
+      }
+    }
+  ],
+  "workers2": [
+    {
+      "concurrency": 1,
+      "requests": 1171,
+      "rps": 292.8,
+      "p50_ms": 2.9,
+      "p95_ms": 5.5,
+      "p99_ms": 6.3,
+      "errors": 0,
+      "replicas": 1,
+      "versions": {
+        "v1": 1171
+      }
+    },
+    {
+      "concurrency": 2,
+      "requests": 2450,
+      "rps": 612.5,
+      "p50_ms": 3.1,
+      "p95_ms": 4.3,
+      "p99_ms": 4.9,
+      "errors": 0,
+      "replicas": 1,
+      "versions": {
+        "v1": 2450
+      }
+    },
+    {
+      "concurrency": 4,
+      "requests": 3081,
+      "rps": 770.2,
+      "p50_ms": 5.1,
+      "p95_ms": 6.8,
+      "p99_ms": 8.3,
+      "errors": 0,
+      "replicas": 1,
+      "versions": {
+        "v1": 3081
+      }
+    },
+    {
+      "concurrency": 8,
+      "requests": 2980,
+      "rps": 745.0,
+      "p50_ms": 10.5,
+      "p95_ms": 15.9,
+      "p99_ms": 18.8,
+      "errors": 0,
+      "replicas": 1,
+      "versions": {
+        "v1": 2980
+      }
+    },
+    {
+      "concurrency": 16,
+      "requests": 2793,
+      "rps": 698.2,
+      "p50_ms": 22.3,
+      "p95_ms": 32.4,
+      "p99_ms": 39.2,
+      "errors": 0,
+      "replicas": 1,
+      "versions": {
+        "v1": 2793
+      }
+    }
+  ],
+  "machine": "Intel i5-12450HX, 12 logical CPUs, 22 GiB RAM, Linux; model v1; 4 s per run"
+}

@@ -1,0 +1,12 @@
+requests sent to each server: 200 (same rows, data/eta_fresh.csv head)
+mean |prod - candidate|      : 9.48 min
+share with diff > 10 min     : 35.0 %  (70/200)
+max diff                     : 51.7 min
+prod      p50 = 4.69 ms, p95 = 8.34 ms
+candidate p50 = 4.73 ms, p95 = 8.25 ms
+
+# alias check (curl to the running prod server on :5101, same row each time)
+before moving alias : {"predictions": [{"eta_minutes": 78.7, "model_version": "v1"}]}
+set prod -> version 2
+after moving alias  : {"predictions": [{"eta_minutes": 78.7, "model_version": "v1"}]}
+set prod -> version 1 (restored)

@@ -1,0 +1,9 @@
+data/
+mlflow.db
+mlruns/
+mlartifacts/
+__pycache__/
+.pytest_cache/
+*.zip
+VIDEO_SCRIPT.md
+Mod4_Assignment_Student.pdf
